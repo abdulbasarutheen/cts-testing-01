@@ -1,0 +1,140 @@
+{
+  "total_records": 50000,
+  "columns": [
+    "patient_id",
+    "age",
+    "gender",
+    "region",
+    "income_band",
+    "insurance_type",
+    "disease",
+    "severity",
+    "distance_to_pharmacy_km",
+    "enrollment_date",
+    "diagnosis_id",
+    "diagnosis_date",
+    "prescription_id",
+    "prescription_date",
+    "drug",
+    "pa_required",
+    "pa_status",
+    "pa_duration_days",
+    "copay_amount",
+    "copay_cohort",
+    "assistance_eligible",
+    "assistance_enrolled",
+    "pharmacy_type",
+    "pharmacy_available",
+    "first_fill_status",
+    "first_fill_date",
+    "days_to_fill",
+    "fill_failure_reason",
+    "expected_refill_date",
+    "actual_refill_date",
+    "refill_status",
+    "days_late",
+    "persistence_status",
+    "refill_failure_reason",
+    "diagnosis_completed",
+    "prescription_completed",
+    "first_fill_completed",
+    "continued_therapy_completed",
+    "last_completed_stage",
+    "dropoff_stage",
+    "overall_dropoff"
+  ],
+  "overall_dropoff": {
+    "True": 28527,
+    "False": 21473
+  },
+  "dropoff_stage": {
+    "nan": 21473,
+    "Prescription \u2192 First Fill": 13323,
+    "Diagnosis \u2192 Prescription": 9552,
+    "First Fill \u2192 Continued Therapy": 5652
+  },
+  "last_completed_stage": {
+    "Continued Therapy": 21473,
+    "Prescription": 13323,
+    "Diagnosis": 9552,
+    "First Fill": 5652
+  },
+  "disease": {
+    "Psoriasis": 12224,
+    "Rheumatoid Arthritis": 10701,
+    "Atopic Dermatitis": 9683,
+    "Crohn's Disease": 8275,
+    "Multiple Sclerosis": 7896,
+    "nan": 1221
+  },
+  "drug": {
+    "Drug-E": 7910,
+    "Drug-B": 6105,
+    "Drug-A": 6100,
+    "Drug-D": 5433,
+    "Drug-C": 5279,
+    "Drug-I": 4873,
+    "Drug-H": 4811,
+    "Drug-F": 4199,
+    "Drug-G": 4065,
+    "nan": 1225
+  },
+  "severity": {
+    "Moderate": 20937,
+    "Mild": 20534,
+    "Severe": 7276,
+    "nan": 1253
+  },
+  "pa_status": {
+    "Not Required": 36694,
+    "Approved": 8281,
+    "Delayed": 2562,
+    "nan": 1267,
+    "Denied": 1196
+  },
+  "fill_failure_reason": {
+    "nan": 37715,
+    "High Cost": 3845,
+    "Insurance Issue": 2694,
+    "Patient Decision": 2059,
+    "Pharmacy Access": 1761,
+    "PA Delay": 1171,
+    "PA Denial": 755
+  },
+  "refill_failure_reason": {
+    "nan": 45075,
+    "Cost": 1421,
+    "Other": 1168,
+    "Support Gap": 895,
+    "Insurance": 737,
+    "Pharmacy Access": 704
+  },
+  "copay_cohort": {
+    "Moderate": 16850,
+    "High": 15811,
+    "Very High": 8577,
+    "nan": 8463,
+    "Low": 299
+  },
+  "insurance_type": {
+    "Private": 26145,
+    "Government": 16677,
+    "Uninsured": 7178
+  },
+  "region": {
+    "South": 17221,
+    "West": 11876,
+    "North": 11465,
+    "East": 9438
+  },
+  "income_band": {
+    "Middle": 26120,
+    "Low": 14188,
+    "High": 9692
+  },
+  "gender": {
+    "Female": 25099,
+    "Male": 23451,
+    "Other": 1450
+  }
+}
